@@ -1,4 +1,4 @@
-# DS4 Auto-Launch Scripts
+e# DS4 Auto-Launch Scripts
 
 Batch scripts to automate DS4Windows startup, error logging, and PlayStation controller setup.
 
